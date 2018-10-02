@@ -1,5 +1,7 @@
 admin
 
+http://support.divio.com/local-development/docker/how-to-use-a-directory-outside-cusers-with-docker-toolbox-on-windowsdocker-for-windows
+
 ```
 docker volume jenkins-home
 docker run --name jenkins-lts -d -p 8080:8888 -p 50000:50000 -v jenkins-home:/var/jenkins_home jenkins/jenkins:lts
