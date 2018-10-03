@@ -1,5 +1,7 @@
 admin
 
+https://zaiste.net/removing_docker_containers/
+
 http://support.divio.com/local-development/docker/how-to-use-a-directory-outside-cusers-with-docker-toolbox-on-windowsdocker-for-windows
 
 ```
