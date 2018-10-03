@@ -6,7 +6,8 @@ http://support.divio.com/local-development/docker/how-to-use-a-directory-outside
 
 ```
 docker volume jenkins-home
-docker run --name jenkins-lts -d -p 8080:8888 -p 50000:50000 -v jenkins-home:/var/jenkins_home jenkins/jenkins:lts
+# -p <port-docker-machine>:<port-docker-container>
+docker run --name jenkins-lts -d -p 8888:8080 -p 50000:50000 -v jenkins-home:/var/jenkins_home jenkins/jenkins:lts
 ```
 
 ```
